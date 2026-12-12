@@ -33,8 +33,8 @@ Guru99 Bank is a web-based banking application that provides banking services fo
 
 ## Project Statistics
 
-* Total Test Cases: 73
-* Passed: 39
+* Total Test Cases: 110
+* Passed: 76
 * Failed: 34
 * Total Bugs Reported: 34
 * Bugs Fixed: 27
